@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1. there are, clients, server, gemini for ai chat, and langsmith to see how many tokens are used for a conversation
 2.
 3.
-4.
+4. we try 3 times, after which we say an error occured try again in some time
 5.
 6.
-7.
+7. it costs 75 tokens with 1.1 sec of delay
 8.
