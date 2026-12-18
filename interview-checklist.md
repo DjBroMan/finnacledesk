@@ -35,6 +35,7 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
+MODULE 1
 1. there are, clients, server, gemini for ai chat, and langsmith to see how many tokens are used for a conversation
 2.
 3.
@@ -42,4 +43,15 @@ For each question, write two or three sentences in your own words, with one real
 5.
 6.
 7. it costs 75 tokens with 1.1 sec of delay
-8.
+8. we made a AI chat bot which answers finance related Qs
+
+
+MODULE 2
+1.
+2. we cross check the citations in the AI's answer
+3.
+4.
+5.
+6. top k elements in a priority queue
+7.
+8. we built a RAG system for a policy book
