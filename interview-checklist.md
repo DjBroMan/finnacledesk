@@ -66,7 +66,7 @@ MODULE 3A
 7.
 8. we made a mcp server, for now, the chat bot is not connected
 
-MODULE 3A
+MODULE 3B
 1. Guard blocks unauthorized access; agent coordinates AI and tools through LangGraph nodes and routing.
 2. 
 3. Cannot access others' data (regex guard) or exceed four calls (routing edge check).
@@ -75,3 +75,13 @@ MODULE 3A
 6. Conversation list flows through nodes, maintaining context while injecting tool results for AI.
 7.
 8. Guard and agent with code-enforced limits. Followed G.U.I.D.E.: requirements, plan, implement, test.
+
+MODULE 4
+1. 
+2. 
+3. No AI, files, database, or clock inside decide_claim(). Pure function signature enforces it.
+4.
+5. 
+6. Set of (vendor, date) tuples. O(1) duplicate lookup instead of O(n) iteration through claims.
+7. Zero cost, instant. No AI call—pure Python decision logic runs in milliseconds locally
+8. Built decide_claim() with three financial rules. Followed G.U.I.D.E.: requirements, plans, code, tests, commit.
