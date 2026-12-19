@@ -55,3 +55,13 @@ MODULE 2
 6. top k elements in a priority queue
 7.
 8. we built a RAG system for a policy book
+
+MODULE 3A
+1. we have made a mcp, we can query the tools and call a tool, in the tool the context is fed by the system not by the ai agent.
+2. 
+3. the agent is not allowed to pass the client id, the system is used, so there is no mishap
+4.
+5. only the text from client is sent, the agent the calls the function without any parameters
+6. 
+7.
+8. we made a mcp server, for now, the chat bot is not connected
