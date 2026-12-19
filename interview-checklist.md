@@ -65,3 +65,13 @@ MODULE 3A
 6. 
 7.
 8. we made a mcp server, for now, the chat bot is not connected
+
+MODULE 3A
+1. Guard blocks unauthorized access; agent coordinates AI and tools through LangGraph nodes and routing.
+2. 
+3. Cannot access others' data (regex guard) or exceed four calls (routing edge check).
+4.
+5. 
+6. Conversation list flows through nodes, maintaining context while injecting tool results for AI.
+7.
+8. Guard and agent with code-enforced limits. Followed G.U.I.D.E.: requirements, plan, implement, test.
