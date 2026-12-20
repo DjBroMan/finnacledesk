@@ -47,14 +47,23 @@ MODULE 1
 
 
 MODULE 2
+
 1.
+
 2. we cross check the citations in the AI's answer
+
 3.
+
 4.
+
 5.
+
 6. top k elements in a priority queue
+
 7.
+
 8. we built a RAG system for a policy book
+
 
 MODULE 3A
 1. we have made a mcp, we can query the tools and call a tool, in the tool the context is fed by the system not by the ai agent.
@@ -77,11 +86,38 @@ MODULE 3B
 8. Guard and agent with code-enforced limits. Followed G.U.I.D.E.: requirements, plan, implement, test.
 
 MODULE 4
+
 1. 
+
 2. 
+
 3. No AI, files, database, or clock inside decide_claim(). Pure function signature enforces it.
+
 4.
+
 5. 
+
 6. Set of (vendor, date) tuples. O(1) duplicate lookup instead of O(n) iteration through claims.
+
 7. Zero cost, instant. No AI call—pure Python decision logic runs in milliseconds locally
+
 8. Built decide_claim() with three financial rules. Followed G.U.I.D.E.: requirements, plans, code, tests, commit.
+
+
+MODULE 5
+
+1. 
+
+2. 
+
+3. The agent can't forge links or decide twice; HMAC signatures and guarded UPDATEs enforce this.
+
+4. 
+
+5. 
+
+6. HMAC-SHA256 for unforgeable signatures; single guarded UPDATE for race-safe "first click wins" logic.
+
+7. 
+
+8. Four cryptographic link functions using HMAC; followed G.U.I.D.E. workflow with student approvals at each stage.
