@@ -1,6 +1,6 @@
 # Guide State
 
-**Current stage:** Finish (in progress)
+**Current stage:** Complete
 
 ## Stages completed
 - Start
@@ -8,3 +8,4 @@
 - Execution Plan
 - Code Generation Plan
 - Code and Test Run
+- Finish

@@ -117,3 +117,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Student said:** "Please make sure guide-docs/guide-state.md and audit.md are up to date. Then run git add -A and check the staged files for keys with this one command, which prints file names only: git grep --cached -lE \"AIza[0-9A-Za-z_-]{30}|lsv2_[a-z]{2}_\". Never open or search .env. If the command lists no files, show me the staged files, then commit with the message \"Module 5: the manager decides\"."
 **Done:** Code and test run approved. Moving to Finish stage.
 **Decision:** Preparing commit.
+
+## Finish, 2026-12-20T11:09:28Z
+**Student said:** (continuing)
+**Done:** Updated audit.md and guide-state.md. Staged all files with `git add -A`. Ran key check `git grep --cached -lE "AIza[0-9A-Za-z_-]{30}|lsv2_[a-z]{2}_"` which found no keys (exit code 1, no match). Staged files: links.py and 6 guide-docs files. Committed with message "Module 5: the manager decides" (commit 208b46a, 7 files changed, 439 insertions).
+**Decision:** Module 5 complete.
