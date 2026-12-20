@@ -121,3 +121,21 @@ MODULE 5
 7. 
 
 8. Four cryptographic link functions using HMAC; followed G.U.I.D.E. workflow with student approvals at each stage.
+
+MODULE 6
+
+1. Handler routes requests. Agent reasons with tools (search, claims). Receipt reader extracts data. Separate concerns, testable parts.
+
+2.  Evals test expectations (cites rules, refuses mistakes). Hallucination rate tracks invented rules. Manual checks verify security guardrails.
+
+3. 
+
+4. 
+
+5. 
+
+6. 
+
+7. $0.0090 for 14 cases, median 3.73 seconds per case. Free tier actual cost: zero rupees.
+
+8. Added two eval cases to scenarios.yaml. Followed G.U.I.D.E.: requirements, plan, code, test, commit with audit trail.
